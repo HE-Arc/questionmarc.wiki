@@ -5,13 +5,13 @@
 * Vivone Tom
 
 # Analyse
-[Cahier des charges]()
-[Spécifications détaillées]()
+* [Cahier des charges]()
+* [Spécifications détaillées]()
 
 # Conception
-[Maquettes / Mockups]()
-[Schéma de classes]()
-[Diagramme de base de données]()
+* [Maquettes / Mockups]()
+* [Schéma de classes]()
+* [Diagramme de base de données]()
 
 # Délivrables
-[Slides](https://github.com/HE-Arc/questionmarc/wiki/_new)
+* [Slides](https://github.com/HE-Arc/questionmarc/wiki/_new)
