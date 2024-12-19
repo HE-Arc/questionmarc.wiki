@@ -13,4 +13,4 @@
 
 
 # Délivrables
-* [Slides](https://github.com/HE-Arc/questionmarc/wiki/_new)
+* [Slides](https://github.com/user-attachments/files/18195997/presentation.pdf)
